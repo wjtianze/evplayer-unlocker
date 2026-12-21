@@ -81,4 +81,4 @@ python -m venv .venv
 
 ## 许可
 
-项目源码采用 MIT 许可证。发行包附有 Python、PyCryptodome、innoextract 及其依赖的许可说明。EVPlayer 属于其原权利人；本项目与其没有隶属或背书关系。
+项目源码采用 [MIT + NO CLAUDE 许可证（MITNC-1.0）](LICENSE)。发行包附有 Python、PyCryptodome、innoextract 及其依赖的许可说明。EVPlayer 属于其原权利人；本项目与其没有隶属或背书关系。
