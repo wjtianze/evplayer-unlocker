@@ -1,5 +1,7 @@
 # EVPlayer Unlocker
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE "MIT + NO CLAUDE (MITNC-1.0)")
+
 **EVPlayer 加密视频导出工具**
 
 把已获授权、能够在 EVPlayer 中正常播放的 `.ev4a` 视频导出为普通 MP4，用自己习惯的播放器观看和离线学习。直接还原音视频数据，不通过录屏，也不重新压制。
