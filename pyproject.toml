@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "evplayer-unlocker"
 version = "1.0.0"
-description = "Export authorized EVPlayer 3.4.9.1 V4A recordings to ordinary MP4 files"
+description = "Export authorized EVPlayer V4A (.ev4a) recordings to MP4 on Windows and macOS"
 readme = "README.md"
 requires-python = ">=3.11"
 license = "LicenseRef-MITNC-1.0"
