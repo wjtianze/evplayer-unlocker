@@ -13,6 +13,8 @@ def inspect_installer(path, extractor=None):
     path = Path(path).resolve()
     if not path.is_file():
         raise ExportError("请选择 EVPlayer 的 Windows 安装包。")
+    if extractor is None and os.name != "nt":
+        raise ExportError("安装包检查仅支持 Windows（依赖 innoextract.exe）；此系统无法检查 Windows 安装包。")
     executable = Path(extractor) if extractor else resource_root()/"runtime/innoextract/innoextract.exe"
     if not executable.is_file():
         raise ExportError("缺少 innoextract；请完整解压发行包，或从源码执行 scripts/fetch-runtime.py。")

@@ -13,3 +13,6 @@ dist/
 *session*.json
 .env*
 runtime/
+macos/build/
+macos/.build/
+.DS_Store
